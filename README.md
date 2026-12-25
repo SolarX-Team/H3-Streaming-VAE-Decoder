@@ -87,6 +87,20 @@ This repo is Apache-2.0. The official H3 weights and `FL2VA` stay under the [Min
 ## Citation
 
 ```bibtex
+@misc{huang2026solarwmlite,
+  title         = {SolarWM-Lite: Less Is More for Interactive World Models},
+  author        = {Junchao Huang and Shengju Qian and Zixin Zhang and
+                   Zhuoran Zhao and Guian Fang and Dongyue Lu and
+                   Xinye Li and Yue Su and Xianghao Kong and Yihua Du and
+                   Zhuotao Tian and Xinting Hu and Shaoshuai Shi and
+                   Xin Wang and Li Jiang},
+  year          = {2026},
+  eprint        = {2612.39765},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.39765}
+}
+
 @misc{chen2026h3streaming,
   title        = {H3 Streaming VAE Decoder: Training-Free Streaming without Future Latents},
   author       = {Chen, Bohong and Chen, Yajing and Du, Yihua and Huang, Junchao and Fang, Guian and Qian, Shengju},
