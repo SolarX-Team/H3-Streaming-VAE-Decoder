@@ -65,6 +65,7 @@
   .post-head .by .fold:hover .rest, .post-head .by .fold.open .rest { display: inline; animation: by-in 0.35s ease; }
   .post-head .by .fold:hover .etal, .post-head .by .fold.open .etal { display: none; }
   @keyframes by-in { from { opacity: 0; } to { opacity: 1; } }
+  .post .update-note{margin:0 0 30px;padding:11px 16px;border-left:3px solid #d97757;border-radius:0 8px 8px 0;background:var(--panel);font-size:15px;line-height:1.65}
   .cite-sec .bib { position: relative; }
   .cite-sec .bib pre { margin: 0; padding-right: 72px; }
   .cite-sec .bib pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -135,6 +136,9 @@
   <p class="by"><span class="fold" tabindex="0" role="button" aria-expanded="false"><span lang="zh">陈博宏<span class="etal"> 等</span><span class="rest">、陈雅静、杜壹华、黄俊超、方桂安、錢湦鉅</span></span><span lang="en">Bohong Chen<span class="etal"> et al.</span><span class="rest">, Yajing Chen, Yihua Du, Junchao Huang, Guian Fang, Shengju Qian</span></span></span></p>
   <p class="by team"><span lang="zh">SolarX-Team, 2026 年 10 月</span><span lang="en">SolarX-Team, October 2026</span></p>
 </header>
+
+<p class="update-note" lang="zh"><strong>2026 年 12 月更新：</strong><a href="https://arxiv.org/abs/2612.39765" target="_blank" rel="noopener noreferrer">SolarWM-Lite</a> 的实时生成采用了这个流式解码器。</p>
+<p class="update-note" lang="en"><strong>Update, December 2026:</strong> <a href="https://arxiv.org/abs/2612.39765" target="_blank" rel="noopener noreferrer">SolarWM-Lite</a> uses this streaming decoder for real-time generation.</p>
 
 <p lang="zh">H3 官方 VAE decoder <span class="cite">[<a href="#ref-1">1</a>]</span> 的窗口大小是 7、stride 是 5：解码当前 5 个 latent 对应的 17 帧时，还需要未来的 2 个 latent 一起参与。这种策略不光要等当前窗口的 5 个 latent 都生成完，还要等未来的 2 个 latent 也生成完才能解码，造成很大的延迟。</p>
 <p lang="en">The official H3 VAE decoder <span class="cite">[<a href="#ref-1">1</a>]</span> uses a window of 7 latents with stride 5: decoding the 17 frames of the current 5 latents also needs the next 2 latents. So decoding has to wait until all 5 latents of the current window are generated, and then until the 2 future latents are generated as well, which adds a lot of latency.</p>
@@ -545,9 +549,23 @@
 
 <section class="refs cite-sec">
 <h2 id="citation"><span lang="zh">引用</span><span lang="en">Citation</span></h2>
-<p lang="zh">如果这篇文章对你有帮助，欢迎引用：</p>
-<p lang="en">If you find this post useful, please cite:</p>
-<div class="bib"><button class="copy" type="button"><span lang="zh">复制</span><span lang="en">Copy</span></button><pre><code>@misc{chen2026h3streaming,
+<p lang="zh">如果这篇文章对你有帮助，欢迎引用 SolarWM-Lite 论文和本篇博客：</p>
+<p lang="en">If you find this post useful, please cite the SolarWM-Lite paper and this post:</p>
+<div class="bib"><button class="copy" type="button"><span lang="zh">复制</span><span lang="en">Copy</span></button><pre><code>@misc{huang2026solarwmlite,
+  title         = {SolarWM-Lite: Less Is More for Interactive World Models},
+  author        = {Junchao Huang and Shengju Qian and Zixin Zhang and
+                   Zhuoran Zhao and Guian Fang and Dongyue Lu and
+                   Xinye Li and Yue Su and Xianghao Kong and Yihua Du and
+                   Zhuotao Tian and Xinting Hu and Shaoshuai Shi and
+                   Xin Wang and Li Jiang},
+  year          = {2026},
+  eprint        = {2612.39765},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.39765}
+}
+
+@misc{chen2026h3streaming,
   title        = {H3 Streaming VAE Decoder: Training-Free Streaming without Future Latents},
   author       = {Chen, Bohong and Chen, Yajing and Du, Yihua and Huang, Junchao and Fang, Guian and Qian, Shengju},
   year         = {2026},
